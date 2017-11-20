@@ -2,8 +2,8 @@
 1. A production README
 1. Hosting on Heroku
 1. Books
-* Users can view (index and show) books
-* Adequate styling
+1. Users can view (index and show) books
+* Adequate styling 
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 1. Bookshelves
@@ -12,7 +12,7 @@
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 1. Reviews
-* Users can write reviews of books
+* Users can write reviews of book
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
@@ -22,5 +22,5 @@
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-Bonus: Search across multiple models
-Bonus: Tags
+**Bonus: Search across multiple models**
+**Bonus: Tags**
