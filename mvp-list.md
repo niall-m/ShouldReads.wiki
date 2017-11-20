@@ -2,7 +2,7 @@
 1. A production README
 1. Hosting on Heroku
 1. Books
-1. Users can view (index and show) books
++ Users can view (index and show) books
 + Adequate styling 
 + Smooth, bug-free navigation
 + Adequate and appropriate seeds to demonstrate the feature
