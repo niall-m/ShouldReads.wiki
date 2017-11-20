@@ -1,5 +1,5 @@
 # React Component Hierarchy
-## * Functional Component Hierarchy
+## Functional Component Hierarchy
 
 * Root
 * * App
@@ -7,7 +7,7 @@
 * * * MainPage
 * * * Footer
 
-NavBar
+## NavBar
 
 NavBar
 Components:
@@ -15,7 +15,7 @@ SessionButtonsContainer + SessionButtons
 State: session
 Note: All other components are rendered inside of MainPage
 
-Books
+## Books
 
 BooksIndexContainer + BooksIndex
 
