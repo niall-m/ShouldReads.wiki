@@ -1,5 +1,7 @@
 Welcome to the ShouldReads wiki!
 
+# ShouldReads Design Documents
+
 [ShouldReads Heroku]() (this link doesn't work yet ;)
 
 + [MVP list](mvp-list)
