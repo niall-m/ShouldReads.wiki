@@ -11,12 +11,12 @@
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
-1. Reviews
+* Reviews
 * Users can write reviews of book
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
-1. Read Status (will read, have read, etc.)
+* Read Status (will read, have read, etc.)
 * Users can toggle whether or not they have read a book
 * Adequate styling
 * Smooth, bug-free navigation
