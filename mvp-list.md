@@ -22,5 +22,5 @@
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-**Bonus: Search across multiple models**
-**Bonus: Tags**
++Bonus: Search across multiple models
++Bonus: Tags
