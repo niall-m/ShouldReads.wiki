@@ -3,45 +3,47 @@
 
 * Root
   * App
-* * * NavBar
-* * * MainPage
-* * * Footer
+    * NavBar
+    * MainPage
+    * Footer
 
 ## NavBar
 
 * NavBar
-Components:
-SessionButtonsContainer + SessionButtons
-State: session
-Note: All other components are rendered inside of MainPage
+  * Components:
+    * SessionButtonsContainer + SessionButtons
+    * State: session
+    * Note: All other components are rendered inside of MainPage
 
 ## Books
 
-BooksIndexContainer + BooksIndex
+* BooksIndexContainer + BooksIndex
+  * Route: /#/dashboard
+  * State: books, users
+  * Components:
+    * BooksIndexItem
+    * State: books[:id], users[:id], ui
 
-Route: /#/dashboard
-State: books, users
-Components:
-BooksIndexItem
-State: books[:id], users[:id], ui
-ProfileIndexContainer + BookIndex
+* ProfileIndexContainer + BookIndex
+  * Route: /#/users/:userId
+  * State: books, users
+  * Components:
+    * BooksIndexItem
+    * State: books[:id], users[:id], ui
+    * BooksShowContainer + BooksShow
 
-Route: /#/users/:userId
-State: books, users
-Components:
-BooksIndexItem
-State: books[:id], users[:id], ui
-BooksShowContainer + BooksShow
+## Session
+* SessionFormContainer + SessionForm
+  * Route: /#/login and /#/signup
+  * State: errors.login
 
 
-SessionFormContainer + SessionForm
-Route: /#/login and /#/signup
-State: errors.login
-UsersSearch
+## Bonus
+### BookSearch
 
-UserSearchIndexContainer + UserSearchIndex
-Route: /#/
-State: ui
-Components:
-UserSearchIndexItem
-State: none (will be made with separate ajax)
+* BookSearchIndexContainer + BookSearchIndex
+  * Route: /#/
+  * State: ui
+  * Components:
+    * BookSearchIndexItem
+    * State: none (will be made with separate ajax)
