@@ -25,3 +25,4 @@
 ### Bonus Objectives
 + Search across multiple models
 + Tags
++ Likes
