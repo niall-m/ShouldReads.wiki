@@ -38,7 +38,7 @@ Shelvings
 |column name|	|data type|	|details|
 |------------|-|------------|-|---------|
 |id|	        |integer|	|not null, primary key|
-|user_id|   	|integer|	|not null, indexed|
+|book_id|   	|integer|	|not null, indexed|
 |shelf_id|      |integer|	|not null|
 |created_at|	|datetime|	|not null|
 |updated_at|	|datetime|	|not null|
