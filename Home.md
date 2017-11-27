@@ -2,7 +2,7 @@ Welcome to the ShouldReads wiki!
 
 # ShouldReads Design Documents
 
-[ShouldReads Heroku]() (this link doesn't work yet ;)
+[ShouldReads Heroku](https://stark-coast-59940.herokuapp.com)
 
 + [MVP list](mvp-list)
 + [Wireframes](wireframes)
