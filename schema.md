@@ -25,20 +25,22 @@ Books
 
 bookshelves
 
-column name	data type	details
-id	        integer	        not null, primary key
-user_id   	integer	        not null, indexed
-shelf_name      string	        not null
-created_at	datetime	not null
-updated_at	datetime	not null
+|column name|	|data type|	|details|
+|------------|-|------------|-|---------|
+|id|	        |integer|	|not null, primary key|
+|user_id|   	|integer|	|not null, indexed|
+|shelf_name|    |string|	|not null|
+|created_at|	|datetime|	|not null|
+|updated_at|	|datetime|	|not null|
 
 
 
 reviews
 
-column name	data type	details
-id	        integer	        not null, primary key
-book_id 	integer	        not null, indexed
-user_id 	integer	        not null, indexed
-created_at	datetime	not null
-updated_at	datetime	not null
+|column name|	|data type|	|details|
+|------------|-|------------|-|---------|
+|id|	        |integer|	|not null, primary key|
+|book_id| 	|integer|	|not null, indexed|
+|user_id| 	|integer|	|not null, indexed|
+|created_at|	|datetime|	|not null|
+|updated_at|	|datetime|	|not null|
