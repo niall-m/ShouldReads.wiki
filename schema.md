@@ -1,4 +1,3 @@
-
 Users
 
 |column name|	|data type|	|details|
@@ -39,10 +38,9 @@ Shelvings
 |------------|-|------------|-|---------|
 |id|	        |integer|	|not null, primary key|
 |book_id|   	|integer|	|not null, indexed|
-|shelf_id|      |integer|	|not null|
+|shelf_id|      |integer|	|not null, indexed|
 |created_at|	|datetime|	|not null|
 |updated_at|	|datetime|	|not null|
-
 
 Reviews
 
