@@ -2,7 +2,7 @@
 Users
 
 |column name|	|data type|	|details|
-|-------|-|---|-|---------|
+|------------|-|------------|-|---------|
 |id|                |integer|     |not null, primary key|
 |username|	    |string|      |not null, indexed|
 |email|	            |string|      |not null, indexed, unique|
@@ -11,16 +11,17 @@ Users
 |created_at|	    |datetime|	  |not null|
 |updated_at|	    |datetime|	  |not null|
 
-books
+Books
 
-column name	data type	details
-id	        integer	        not null, primary key
-title   	string	        not null, indexed
-description     text	        not null
-author  	string	        not null
-cover_img  	string	        not null
-created_at	datetime	not null
-updated_at	datetime	not null
+|column name|	|data type|	|details|
+|------------|-|------------|-|---------|
+|id|	        |integer|	|not null, primary key|
+|title|   	|string|	|not null, indexed|
+|description|   |text|	        |not null|
+|author|  	|string|	|not null|
+|cover_img|  	|string|	|not null|
+|created_at|	|datetime|	|not null|
+|updated_at|	|datetime|	|not null|
 
 bookshelves
 
