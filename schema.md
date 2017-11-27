@@ -23,7 +23,7 @@ Books
 |created_at|	|datetime|	|not null|
 |updated_at|	|datetime|	|not null|
 
-bookshelves
+Bookshelves
 
 |column name|	|data type|	|details|
 |------------|-|------------|-|---------|
@@ -33,7 +33,7 @@ bookshelves
 |created_at|	|datetime|	|not null|
 |updated_at|	|datetime|	|not null|
 
-shelvings
+Shelvings
 
 |column name|	|data type|	|details|
 |------------|-|------------|-|---------|
@@ -44,7 +44,7 @@ shelvings
 |updated_at|	|datetime|	|not null|
 
 
-reviews
+Reviews
 
 |column name|	|data type|	|details|
 |------------|-|------------|-|---------|
