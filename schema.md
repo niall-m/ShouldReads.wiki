@@ -13,9 +13,10 @@ books
 
 column name	data type	details
 id	        integer	        not null, primary key
-bookname	string	        not null, indexed
-genre	        string	        not null
-author_id	integer	        not null
+title   	string	        not null, indexed
+description     text	        not null
+author  	string	        not null
+cover_img  	string	        not null
 created_at	datetime	not null
 updated_at	datetime	not null
 
